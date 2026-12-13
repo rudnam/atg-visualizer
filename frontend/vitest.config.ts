@@ -5,6 +5,6 @@ export default defineConfig({
     root: "./src",
     environment: "jsdom",
     globals: true,
-    setupFiles: "./src/test-utils/setupTests.ts",
+    setupFiles: "./test-utils/setupTests.ts",
   },
 });

@@ -55,6 +55,7 @@
     "vitest": "^4.1.12"
   },
   "overrides": {
-    "maplibre-gl": "^5.24.1"
+    "maplibre-gl": "^5.24.1",
+    "plotly.js": "^3.7.0"
   }
 }
