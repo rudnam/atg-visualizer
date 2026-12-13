@@ -17,11 +17,11 @@ Object.defineProperty(window, "matchMedia", {
   }),
 });
 
-global.ResizeObserver = vi.fn().mockImplementation(() => ({
-  observe: vi.fn(),
-  unobserve: vi.fn(),
-  disconnect: vi.fn(),
-}));
+global.ResizeObserver = class ResizeObserver {
+  observe = vi.fn();
+  unobserve = vi.fn();
+  disconnect = vi.fn();
+};
 
 vi.spyOn(window, "alert").mockImplementation(() => {});
 global.URL.createObjectURL = vi.fn(() => "mocked-url");
